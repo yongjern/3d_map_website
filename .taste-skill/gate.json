@@ -1,0 +1,51 @@
+{
+ "start": "2026-11-21T15:07:25.138Z",
+ "round": 0,
+ "idle": 0,
+ "errors": 1,
+ "status": "error",
+ "history": [
+  {
+   "at": "2026-11-21T16:36:41.446Z",
+   "mode": "manual",
+   "status": "error",
+   "fails": 0,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://localhost:3000/",
+  "root": null,
+  "kind": "software",
+  "category": "interactive 3D pet shop presentation",
+  "primary": "Start guided tour",
+  "rounds": 3,
+  "start": "2026-11-21T15:07:25.138Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "fp": "3288b42a2c72f0b1",
+ "page": "http://localhost:3000/",
+ "found": {
+  "fails": [],
+  "warns": [],
+  "crashed": [
+   "the copy (the page showed no <main>, <section> or <h1> to lint)",
+   "consistency.mjs timed out",
+   "check.mjs could not run (exit 2: no Chrome found (set CHROME_PATH))"
+  ],
+  "seconds": {
+   "consistency": 492,
+   "layout": 1
+  }
+ },
+ "open": [],
+ "waived": [],
+ "warnCount": 0,
+ "note": "the copy (the page showed no <main>, <section> or <h1> to lint); consistency.mjs timed out; check.mjs could not run (exit 2: no Chrome found (set CHROME_PATH))",
+ "at": "2026-11-21T16:36:41.451Z"
+}
